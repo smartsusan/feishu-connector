@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+.env
+frontend/dist
+backend/public/config
+k8s/secret.yaml

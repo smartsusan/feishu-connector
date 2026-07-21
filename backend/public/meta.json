@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "type": "data_connector",
+  "extraData": {
+    "disabledPeriodicSync": false,
+    "dataSourceConfigUiUri": "__CONFIG_UI_URI__",
+    "initHeight": 680,
+    "initWidth": 1000
+  },
+  "protocol": {
+    "type": "http",
+    "httpProtocol": {
+      "uris": [
+        { "type": "tableMeta", "uri": "/api/table_meta" },
+        { "type": "records", "uri": "/api/records" }
+      ]
+    }
+  }
+}
